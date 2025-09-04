@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nemu Collections</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <h1>👔 Nemu Collections</h1>
+    <p>Premium Suits & Elegant Dowry Sets</p>
+    <button id="themeToggle">🌙 Toggle Dark Mode</button>
+  </header>
+
+  <!-- Part 1: Interactive Elements -->
+  <section>
+    <h2>🎉 Special Offers</h2>
+    <button id="offerBtn">Click to Reveal Offer</button>
+    <p id="offerText" class="hidden">🔥 Get 15% off all dowry sets this week!</p>
+  </section>
+
+  <!-- Part 2: FAQ (Collapsible) -->
+  <section>
+    <h2>❓ Frequently Asked Questions</h2>
+    <div class="faq">
+      <h3 class="faq-question">Do you deliver outside Nairobi?</h3>
+      <p class="faq-answer hidden">✅ Yes, we deliver countrywide within 2-3 days.</p>
+    </div>
+    <div class="faq">
+      <h3 class="faq-question">Can I customize a suit?</h3>
+      <p class="faq-answer hidden">🎨 Absolutely! We offer made-to-measure tailoring.</p>
+    </div>
+  </section>
+
+  <!-- Part 3: Contact Form -->
+  <section>
+    <h2>📋 Contact Us</h2>
+    <form id="contactForm">
+      <label for="name">Full Name:</label>
+      <input type="text" id="name" name="name">
+
+      <label for="email">Email:</label>
+      <input type="text" id="email" name="email">
+
+      <label for="password">Password:</label>
+      <input type="password" id="password" name="password">
+
+      <button type="submit">Submit</button>
+      <p id="formMessage"></p>
+    </form>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
